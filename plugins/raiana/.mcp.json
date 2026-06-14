@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "raiana": {
+      "cwd": ".",
+      "command": "node",
+      "args": [
+        "./scripts/raiana-mcp-server.mjs"
+      ]
+    }
+  }
+}

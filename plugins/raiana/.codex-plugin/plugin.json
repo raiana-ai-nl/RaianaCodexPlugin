@@ -1,0 +1,47 @@
+{
+  "name": "raiana",
+  "version": "0.2.0",
+  "description": "Connect Codex to Raiana regulatory intelligence with first-use API key setup.",
+  "author": {
+    "name": "Raiana B.V.",
+    "email": "info@raiana.ai",
+    "url": "https://raiana.ai/"
+  },
+  "homepage": "https://raiana.ai/mcp-server/",
+  "license": "Proprietary",
+  "keywords": [
+    "raiana",
+    "regulatory",
+    "medical-devices",
+    "mdr",
+    "ivdr",
+    "fda",
+    "eu-ai-act",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Raiana",
+    "shortDescription": "Regulatory intelligence for MDR, IVDR, FDA, and the EU AI Act.",
+    "longDescription": "Connects Codex to Raiana's regulatory assistants for medical device and AI regulatory questions, with first-use API key setup stored locally for future use.",
+    "developerName": "Raiana B.V.",
+    "category": "Productivity",
+    "capabilities": [
+      "MCP",
+      "Regulatory research",
+      "Medical device guidance"
+    ],
+    "websiteURL": "https://raiana.ai/",
+    "privacyPolicyURL": "https://raiana.ai/privacy-policy/",
+    "termsOfServiceURL": "https://raiana.ai/terms-of-service/",
+    "defaultPrompt": [
+      "Ask Raiana about MDR classification.",
+      "Check an IVDR question with Raiana.",
+      "Ask Raiana about FDA device rules."
+    ],
+    "brandColor": "#F6C4A8",
+    "composerIcon": "./assets/raiana-logo.png",
+    "logo": "./assets/raiana-logo.png"
+  },
+  "mcpServers": "./.mcp.json"
+}
